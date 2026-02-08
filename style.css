@@ -1,0 +1,19 @@
+.body{
+    background-color: #F3F6FD;
+}
+.button{
+    
+    border-radius: 100px;
+    background:linear-gradient(90deg,#4776E6 0%, #8E54E9 100% ) !important;
+    color: #f0f0f0;
+    border-radius: 100px;
+    
+}
+
+
+.hero{
+    background-color: #5E5CE6;
+    color:white;
+    border-radius: 10px;
+    border: none;
+}
